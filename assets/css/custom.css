@@ -532,3 +532,10 @@
   .home-hero-text h1 { font-size: 2.1rem; }
   .home-mascot { width: 112px; height: 112px; }
 }
+
+/* Cards: Hextra pushes the card text to the bottom (margin-top: auto) so it sits below an optional image.
+   Cards without an image then start their title lower when their description is shorter than the
+   neighbouring card's. Keep the text at the top whenever there's no image above it. */
+.hextra-card > div:first-child {
+  margin-top: 0;
+}

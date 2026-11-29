@@ -1,8 +1,6 @@
 ---
 toc: false
-params:
-  images:
-    - "/images/disgo-home-page.jpg"
+description: Build Discord bots in Go, the modular way. Guides and documentation for DisGo and DisGoLink.
 ---
 
 <div class="home-hero">
