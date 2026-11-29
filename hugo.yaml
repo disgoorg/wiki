@@ -19,30 +19,39 @@ markup:
 
 menu:
   main:
+    - name: Guide
+      pageRef: /guide/introduction
+      weight: 1
+    - name: DisGo
+      pageRef: /docs/disgo
+      weight: 2
+    - name: DisGoLink
+      pageRef: /docs/disgolink
+      weight: 3
+    - name: Libraries
+      pageRef: /docs/libraries
+      weight: 4
     - name: Go Reference
       url: https://pkg.go.dev/github.com/disgoorg/disgo
-      weight: 1
+      weight: 5
       params:
         type: link
         icon: arrow-up-right
-    - name: Guide
-      pageRef: /guide/introduction
-      weight: 2
-    - name: Theme Toggle
-      weight: 3
-      params:
-        type: theme-toggle
     - name: Search
-      weight: 4
+      weight: 6
       params:
         type: search
+    - name: Theme Toggle
+      weight: 7
+      params:
+        type: theme-toggle
     - name: GitHub
-      weight: 5
-      url: "https://github.com/disgoorg/disgo"
+      weight: 8
+      url: "https://github.com/disgoorg"
       params:
         icon: github
     - name: Discord
-      weight: 6
+      weight: 9
       url: "https://discord.gg/9tKpqXjYVC"
       params:
         icon: discord
@@ -53,15 +62,19 @@ params:
   banner:
     key: "work-in-progress"
     message: |
-      🚧 This wiki is a work in progress. Please refer to the official [documentation](https://github.com/disgoorg/disgo) for the most accurate and up-to-date information. 🚧
+      🚧 This wiki is a work in progress. If something looks off, check the [Go Reference](https://pkg.go.dev/github.com/disgoorg/disgo) or ask on [Discord](https://discord.gg/9tKpqXjYVC). 🚧
+  page:
+    width: full
+
   navbar:
-    width: wide
+    width: full
     displayTitle: true
     displayLogo: true
     logo:
       path: images/logo.png
 
   footer:
+    width: full
     displayCopyright: true
     displayPoweredBy: true
 

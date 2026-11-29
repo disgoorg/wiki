@@ -1,3 +1,33 @@
+/* Theme: colors taken from the DisGo gopher mascot.
+   600 = #5865F2 (the gopher's blue), 700 = #4858D0 (its shading), 400 = #8C95FF (accent on dark backgrounds).
+   The full scale is set explicitly so every page uses exactly the same shades as the home page. */
+:root,
+.dark {
+  --primary-hue: 235deg;
+  --primary-saturation: 86%;
+  --primary-lightness: 65%;
+  --hx-color-primary-50: #eef0fe;
+  --hx-color-primary-100: #e0e3fd;
+  --hx-color-primary-200: #c6cbfb;
+  --hx-color-primary-300: #a3aaf8;
+  --hx-color-primary-400: #8c95ff;
+  --hx-color-primary-500: #6d78f6;
+  --hx-color-primary-600: #5865f2;
+  --hx-color-primary-700: #4858d0;
+  --hx-color-primary-800: #3a46a8;
+  --hx-color-primary-900: #2f3a85;
+  --hx-color-primary-950: #1e2456;
+  --disgo-accent: var(--hx-color-primary-600);
+}
+.dark {
+  --disgo-accent: var(--hx-color-primary-400);
+}
+
+/* Links use the accent: the gopher blue on light, the lighter blue on dark (for contrast) */
+.dark .content :where(a):not(:where([class~=not-prose], [class~=not-prose] *)) {
+  color: var(--disgo-accent);
+}
+
 @layer theme {
     :root {
         --hx-default-mono-font-family: 'Monaspace Krypton', monospace;
@@ -443,4 +473,62 @@
     /* TextWhitespace */
     .chroma .w {}
 
+}
+
+/* Home page */
+.home-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 2.5rem 0 1rem;
+}
+.home-hero-text { flex: 1 1 auto; min-width: 0; }
+.home-hero-text h1 {
+  font-size: 2.75rem;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin: 0 0 1rem;
+}
+.home-hero-text h1 span { color: var(--disgo-accent); }
+.home-hero-text p {
+  font-size: 1.125rem;
+  color: #4b5563;
+  margin: 0 0 1.5rem;
+  max-width: 34rem;
+}
+.dark .home-hero-text p { color: #9ca3af; }
+.home-mascot {
+  flex: 0 0 auto;
+  width: 176px;
+  height: 176px;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 12px 24px rgba(88, 101, 242, 0.35));
+}
+.home-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.home-btn {
+  display: inline-block;
+  padding: 0.6rem 1.25rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  border: 1px solid var(--hx-color-primary-600);
+  transition: background-color 0.15s, color 0.15s;
+}
+.home-btn-primary { background: var(--hx-color-primary-600); color: #fff !important; }
+.home-btn-primary:hover { background: var(--hx-color-primary-700); border-color: var(--hx-color-primary-700); }
+.home-btn-secondary { color: var(--disgo-accent) !important; border-color: var(--disgo-accent); }
+.home-btn-secondary:hover { background: rgba(88, 101, 242, 0.1); }
+.home-inline-mascot {
+  width: 48px;
+  height: 48px;
+  image-rendering: pixelated;
+  float: right;
+  margin: 0 0 0.5rem 1rem;
+}
+@media (max-width: 640px) {
+  .home-hero { flex-direction: column-reverse; align-items: flex-start; }
+  .home-hero-text h1 { font-size: 2.1rem; }
+  .home-mascot { width: 112px; height: 112px; }
 }

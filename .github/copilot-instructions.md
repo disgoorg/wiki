@@ -7,7 +7,7 @@ applyTo: "**"
 ## Project Overview
 
 This is the official wiki for **DisGo** - a Discord bot library for the Go programming language. The wiki is built using:
-- **Hugo** static site generator (v0.147.9+)
+- **Hugo** static site generator (v0.170.1+)
 - **Hextra** theme for documentation
 - Deployed via Netlify/GitHub Pages
 - Content written in Markdown with Hugo front matter
@@ -26,10 +26,14 @@ This is the official wiki for **DisGo** - a Discord bot library for the Go progr
 /workspaces/disgo-wiki/
 ├── content/              # All wiki content (Markdown files)
 │   ├── _index.md        # Homepage
-│   └── guide/           # Main guide sections
-│       ├── introduction.md
-│       ├── getting-started/
-│       └── disgo-bot/
+│   ├── guide/           # Step-by-step beginner tutorial
+│   │   ├── introduction.md
+│   │   ├── getting-started/
+│   │   └── disgo-bot/
+│   └── docs/            # Topic-based documentation
+│       ├── disgo/       # DisGo (gateway, rest, interactions, cache, voice, ...)
+│       ├── disgolink/   # DisGoLink (Lavalink client) + plugins/
+│       └── libraries/   # snowflake, json, omit, godave, paginator, oteldisgo, ...
 ├── static/              # Static assets (images, etc.)
 ├── layouts/             # Custom Hugo layouts/templates
 ├── assets/              # Asset pipeline files (CSS, JS)

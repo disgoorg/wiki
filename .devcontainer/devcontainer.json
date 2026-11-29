@@ -1,5 +1,5 @@
 {
-  "image": "mcr.microsoft.com/devcontainers/go:1-bookworm",
+  "image": "mcr.microsoft.com/devcontainers/go:1-trixie",
   "features": {
     "ghcr.io/devcontainers/features/common-utils:2": {
       "configureZshAsDefaultShell": true
@@ -11,7 +11,7 @@
     "ghcr.io/devcontainers/features/git:1": {},
     "ghcr.io/devcontainers/features/hugo:1": {
       "extended": true,
-      "version": "0.147.9"
+      "version": "0.170.1"
     },
     "ghcr.io/devcontainers/features/node:1": {}
   },
